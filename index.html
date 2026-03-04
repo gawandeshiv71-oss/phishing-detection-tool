@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CyberShield Pro - Website Safety Scanner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark">
+
+<div class="toggle">
+    <button onclick="toggleTheme()">🌙 Toggle Theme</button>
+</div>
+
+<div class="container">
+
+    <h2>CyberShield Pro</h2>
+
+    <input type="text" id="urlInput" placeholder="Enter website URL">
+    <br>
+    <button onclick="checkWebsite()">Scan Website</button>
+
+    <!-- Circular Risk Meter -->
+    <div class="meter" id="riskMeter">0%</div>
+
+    <!-- Progress Bar -->
+    <div class="progress">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Result Output -->
+    <div id="result" class="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
